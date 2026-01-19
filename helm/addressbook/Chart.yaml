@@ -1,0 +1,15 @@
+apiVersion: v2
+name: addressbook-python
+description: User Address Directory API in Python FastAPI
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+keywords:
+  - addressbook
+  - api
+  - python
+  - fastapi
+  - rest
+maintainers:
+  - name: Developer
+    email: dev@example.com
